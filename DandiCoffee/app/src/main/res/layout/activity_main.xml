@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/coffee_cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:contentDescription="Logo Coffeeshop" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="DANDI COFFEE"
+            android:textColor="@color/coffee_dark"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Pemesanan Kopi Online"
+            android:textColor="@color/coffee_brown"
+            android:textSize="14sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- CARD FORM -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etNamaPemesan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Pemesan"
+                android:inputType="textPersonName"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/edit_text" />
+
+            <EditText
+                android:id="@+id/etNoMeja"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="No. Meja"
+                android:inputType="number"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/edit_text" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Varian Kopi"
+                android:textColor="@color/coffee_dark"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <Spinner
+                android:id="@+id/spinnerKopi"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="12dp"
+                android:background="@android:drawable/btn_dropdown" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tambah Topping"
+                android:textColor="@color/coffee_dark"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <CheckBox
+                android:id="@+id/cbSusu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Susu Kental (Rp 3.000)" />
+
+            <CheckBox
+                android:id="@+id/cbCaramel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Caramel (Rp 4.000)" />
+
+            <CheckBox
+                android:id="@+id/cbChoco"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Choco Chips (Rp 5.000)" />
+
+            <CheckBox
+                android:id="@+id/cbWhip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Whipped Cream (Rp 4.500)"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btnPesan"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="PESAN SEKARANG"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button" />
+
+        </LinearLayout>
+
+        <!-- HASIL -->
+        <LinearLayout
+            android:id="@+id/layoutHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_marginTop="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Detail Pesanan"
+                android:textColor="@color/coffee_dark"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvTopping"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Topping: -"
+                android:textColor="@color/coffee_brown"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvJumlah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jumlah Topping: 0"
+                android:textColor="@color/coffee_brown"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvHargaSatuan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Harga Satuan Kopi: Rp 0"
+                android:textColor="@color/coffee_brown"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvTotalHarga"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Harga: Rp 0"
+                android:textColor="@color/coffee_dark"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
